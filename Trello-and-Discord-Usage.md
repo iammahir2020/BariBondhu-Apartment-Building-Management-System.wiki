@@ -54,6 +54,16 @@ Tawhid (Security Guard) moved his card to **Doing** on 11 October, ticked the st
 them again while he was still working on them, and finished the remaining items and moved the card to **Done** on
 16 October.
 
+![Activity log of the Committee Member user stories card](images/trello-discord/trello-activity-committee-member.png)
+
+Ayesha (Committee Member) moved her card to **Doing** on 16 October, ticked all five checklist items on 22 October and
+moved it to **Done** the same evening.
+
+![Activity log of the Maintenance Staff user stories card](images/trello-discord/trello-activity-maintenance-staff.png)
+
+Adika (Maintenance Staff) moved her card from Doing to **Done** on 25 October and ticked all five checklist items a
+couple of minutes later.
+
 ![Activity log of the Resident user stories card](images/trello-discord/trello-activity-resident.png)
 
 Mahir (Resident) moved his card to **Doing** on 10 October, finished all five checklist items on 14 October and moved
