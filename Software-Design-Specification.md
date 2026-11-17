@@ -6,10 +6,10 @@
 
 Release 1 · CSE 451 Software Engineering, Autumn 2026 · Independent University, Bangladesh
 
-This document describes the design of Release 1 as specified in the [SRS](Software-Requirements-Specification) (version 1.3). It holds the
+This document describes the design of Release 1 as specified in the [SRS](Software-Requirements-Specification) (version 1.5). It holds the
 four analysis models the course asks for: UML use case diagrams, use case narratives, state diagrams and a data flow
-diagram. Each user class owner wrote the part for their class; the Resident owner also wrote the System
-Administrator part and drew the team's data flow diagram.
+diagram. There is one part for each user class, including the System Administrator, and one data flow diagram for
+the whole system.
 Story IDs (RES, SG, BM, CM, MNT, ADM), business rules (BR) and non-functional requirements (NFR) refer to the SRS.
 
 ## Parts
@@ -20,7 +20,7 @@ Story IDs (RES, SG, BM, CM, MNT, ADM), business rules (BR) and non-functional re
 | [Building Manager](SDS-Building-Manager) | Jannatul Ferdus Nishi | UC-BM01 to UC-BM22 | Staff account, Announcement, Overpayment |
 | [System Administrator](SDS-System-Administrator) | Mahir Al Kamal | UC-ADM01 to UC-ADM04 | (manager account: see Staff account) |
 | [Committee Member](SDS-Committee-Member) | Ayesha Siddiqa | UC-C01 to UC-C12 | Expense, Opening balance, Fund summary, Charge rate |
-| [Security Guard](SDS-Security-Guard) | Tawhid | UC-SG01 to UC-SG09 | Visit, Shift |
+| [Security Guard](SDS-Security-Guard) | Tawhid Moslim | UC-SG01 to UC-SG09 | Visit, Shift |
 | [Maintenance Staff](SDS-Maintenance-Staff) | Adika Rahman | UC-MNT01 to UC-MNT08 | Fault ticket |
 | [Data flow diagram](SDS-Data-Flow-Diagram) | Mahir Al Kamal | Level 0 (context diagram) for the whole system | |
 

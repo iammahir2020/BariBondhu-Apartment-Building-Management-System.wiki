@@ -2,33 +2,33 @@
 
 > Generated from [`docs/sds/resident/Resident_SDS.md`](https://github.com/iammahir2020/BariBondhu-Apartment-Building-Management-System/blob/main/docs/sds/resident/Resident_SDS.md) on `main`. Edit that file, not this page; the wiki is rebuilt from it.
 
-This part covers the Resident user class of BariBondhu (Apartment Building Management System). Story IDs (RES), business rules (BR) and non-functional requirements (NFR) refer to the SRS.
+This part covers residents: the owners and tenants who share one household account per flat. IDs such as RES-01, BR-05 and NFR-06 refer to the SRS.
 
-The diagrams are `.drawio.svg` files in `diagrams/resident/`. To edit one, open it in draw.io or the VS Code Draw.io Integration extension.
+The diagrams are `.drawio.svg` files in `diagrams/resident/use_case/` and `diagrams/resident/state_diagrams/`. To edit one, open it in draw.io or the VS Code Draw.io Integration extension.
 
 ## 1. UML use case diagrams
 
-The Resident is the primary actor. The Payment Gateway, the Email Service and the Building Manager join in as secondary actors. There are four diagrams, one per subsystem. Apart from Reset password, every use case needs the resident to be logged in, which the diagrams show as «include» Log in. Pay bill is drawn in italics because it is abstract: a resident never just "pays", they pay online or record a cash or bank payment. The condition for each «extend» is written on its arrow.
+The Resident is the primary actor. The Payment Gateway takes online payments, the Email Service sends reset links, and the Building Manager checks cash and bank claims and receives fault reports. There are four diagrams, one per subsystem. Every use case outside Accounts and Login includes Log in. Pay bill is drawn in italics because it is abstract: a resident never just "pays", they pay online or record a cash or bank payment. The condition for each «extend» is written on its arrow.
 
-![Resident use cases: Accounts and Login](https://raw.githubusercontent.com/iammahir2020/BariBondhu-Apartment-Building-Management-System/main/diagrams/resident/resident-usecase-1-accounts-login.drawio.svg)
+![Resident use cases: Accounts and Login](https://raw.githubusercontent.com/iammahir2020/BariBondhu-Apartment-Building-Management-System/main/diagrams/resident/use_case/resident-usecase-1-accounts-login.drawio.svg)
 
 *Figure R1: Resident use cases: Accounts and Login*
 
-![Resident use cases: Bills and Payments](https://raw.githubusercontent.com/iammahir2020/BariBondhu-Apartment-Building-Management-System/main/diagrams/resident/resident-usecase-2-bills-payments.drawio.svg)
+![Resident use cases: Bills and Payments](https://raw.githubusercontent.com/iammahir2020/BariBondhu-Apartment-Building-Management-System/main/diagrams/resident/use_case/resident-usecase-2-bills-payments.drawio.svg)
 
 *Figure R2: Resident use cases: Bills and Payments*
 
-![Resident use cases: Fault Tickets](https://raw.githubusercontent.com/iammahir2020/BariBondhu-Apartment-Building-Management-System/main/diagrams/resident/resident-usecase-3-fault-tickets.drawio.svg)
+![Resident use cases: Fault Tickets](https://raw.githubusercontent.com/iammahir2020/BariBondhu-Apartment-Building-Management-System/main/diagrams/resident/use_case/resident-usecase-3-fault-tickets.drawio.svg)
 
 *Figure R3: Resident use cases: Fault Tickets*
 
-![Resident use cases: Guests, Feedback and Announcements](https://raw.githubusercontent.com/iammahir2020/BariBondhu-Apartment-Building-Management-System/main/diagrams/resident/resident-usecase-4-guests-feedback-announcements.drawio.svg)
+![Resident use cases: Guests, Feedback and Announcements](https://raw.githubusercontent.com/iammahir2020/BariBondhu-Apartment-Building-Management-System/main/diagrams/resident/use_case/resident-usecase-4-guests-feedback-announcements.drawio.svg)
 
 *Figure R4: Resident use cases: Guests, Feedback and Announcements*
 
 ## 2. Use case narratives
 
-Each use case has its own narrative in the Lecture 3 table format. An alternate flow is numbered after the step it branches from, so 2a branches from step 2.
+The narratives use the Lecture 3 table format described in [SDS.md](Software-Design-Specification#notation).
 
 ### UC-R01 Log in
 
@@ -141,7 +141,7 @@ Each use case has its own narrative in the Lecture 3 table format. An alternate 
 | **Use case** | UC-R09 View fund summary (RES-05) |
 | **Actors** | Primary: Resident |
 | **Precondition** | The resident is logged in («include» Log in). |
-| **Trigger** | The resident opens Building fund. |
+| **Trigger** | The resident opens Fund summary. |
 | **Main success scenario** | 1. System finds the latest month the manager has published.<br>2. System shows the opening balance, total collected, total spent by category (repair, salary, utility, other), the closing balance and the total outstanding.<br>3. Resident can pick an earlier published month. |
 | **Alternate flows** | 1a. This month's summary isn't published yet → System shows the last published month and a note that this month isn't ready. |
 | **Postcondition** | Nothing changes. |
@@ -251,13 +251,15 @@ Each use case has its own narrative in the Lecture 3 table format. An alternate 
 | **Postcondition** | Nothing changes. |
 | **Non-functional** | In-app notification within 1 minute, plus email when the account has one (NFR-29). Bangla and English (NFR-22). |
 
+Every resident use case also has the emergency screen 2 taps away (NFR-16).
+
 ## 3. State diagrams
 
-Each object has one state diagram, drawn by one member, so no two diagrams can disagree. The Resident part owns these four. The others are in the parts of the class that moves them most: Fault ticket (Maintenance Staff); Staff account, Announcement and Overpayment (Building Manager); Expense, Opening balance, Fund summary and Charge rate (Committee Member); Visit and Shift (Security Guard).
+This part draws four objects: the Bill, Guest pass, Payment claim and Household account. Every other object is drawn once, in the part whose class moves it most: Fault ticket (Maintenance Staff); Staff account, Announcement and Overpayment (Building Manager); Expense, Opening balance, Fund summary and Charge rate (Committee Member); Visit and Shift (Security Guard).
 
 ### Bill
 
-![State diagram of a Bill](https://raw.githubusercontent.com/iammahir2020/BariBondhu-Apartment-Building-Management-System/main/diagrams/resident/resident-state-1-bill.drawio.svg)
+![State diagram of a Bill](https://raw.githubusercontent.com/iammahir2020/BariBondhu-Apartment-Building-Management-System/main/diagrams/resident/state_diagrams/resident-state-1-bill.drawio.svg)
 
 *Figure R5: State diagram of a Bill*
 
@@ -265,7 +267,7 @@ A bill is in one payment flow at a time (BR-03), and only the gateway's confirma
 
 ### Guest pass
 
-![State diagram of a Guest pass](https://raw.githubusercontent.com/iammahir2020/BariBondhu-Apartment-Building-Management-System/main/diagrams/resident/resident-state-2-guest-pass.drawio.svg)
+![State diagram of a Guest pass](https://raw.githubusercontent.com/iammahir2020/BariBondhu-Apartment-Building-Management-System/main/diagrams/resident/state_diagrams/resident-state-2-guest-pass.drawio.svg)
 
 *Figure R6: State diagram of a Guest pass*
 
@@ -273,7 +275,7 @@ A pass works from its start date-time to its end date-time, 24 hours at most (BR
 
 ### Payment claim
 
-![State diagram of a Payment claim](https://raw.githubusercontent.com/iammahir2020/BariBondhu-Apartment-Building-Management-System/main/diagrams/resident/resident-state-3-payment-claim.drawio.svg)
+![State diagram of a Payment claim](https://raw.githubusercontent.com/iammahir2020/BariBondhu-Apartment-Building-Management-System/main/diagrams/resident/state_diagrams/resident-state-3-payment-claim.drawio.svg)
 
 *Figure R7: State diagram of a Payment claim*
 
@@ -281,7 +283,7 @@ A claim starts when the resident records a cash or bank payment, and the amount 
 
 ### Household account
 
-![State diagram of a Household account](https://raw.githubusercontent.com/iammahir2020/BariBondhu-Apartment-Building-Management-System/main/diagrams/resident/resident-state-4-household-account.drawio.svg)
+![State diagram of a Household account](https://raw.githubusercontent.com/iammahir2020/BariBondhu-Apartment-Building-Management-System/main/diagrams/resident/state_diagrams/resident-state-4-household-account.drawio.svg)
 
 *Figure R8: State diagram of a Household account*
 
@@ -291,4 +293,4 @@ The fault ticket a resident reports has its state diagram in the Maintenance Sta
 
 ## 4. Data flow diagrams
 
-The team draws one data flow diagram for the whole system, Level 0 (the context diagram), in [Data_Flow_Diagrams.md](SDS-Data-Flow-Diagram). The Resident's flows are the ones to and from the Resident entity there: log-in details, payments and claims, fault reports, guest passes and feedback going in; bills, receipts, ticket updates, pass codes, the fund summary and announcements coming out.
+There is one data flow diagram for the whole system, Level 0 (the context diagram), in [Data_Flow_Diagrams.md](SDS-Data-Flow-Diagram). The Resident's flows are the ones to and from the Resident entity there: log-in details, payments and claims, fault reports, "Me too", cancellations, guest passes and feedback going in; bills, receipts, payment status, reminders, ticket updates, pass codes, arrival notices, the fund summary, announcements and emergency numbers coming out.
