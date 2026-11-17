@@ -8,16 +8,16 @@ Each section of the final report has its own page here. Use the sidebar to move 
 | # | Page | Owner | Status |
 |---|---|---|---|
 | 1 | [[Software Requirements Specification]] | All | Done |
-| 2 | [[Software Design Specification]] | All | In progress |
+| 2 | [[Software Design Specification]] | All | Done |
 | 3 | [[Trello and Discord Usage]] | | Not started |
-| 4 | [[Architectural Pattern]] | | Not started |
-| 5 | [[Coding Standards]] | | Not started |
-| 6 | [[Source Code Documentation Tool]] | | Not started |
+| 4 | [[Architectural Pattern]] | | In progress: diagram to add |
+| 5 | [[Coding Standards]] | | In progress: error-handling rules to add |
+| 6 | [[Source Code Documentation Tool]] | | In progress: generated output to add |
 | 7 | [[UI Design]] | | Not started |
 | 8 | [[Nielsen Usability Heuristics]] | | Not started |
-| 9 | [[Code Review Tools and Findings]] | | Not started |
-| 10 | [[Git Usage]] | | Not started |
-| 11 | [[Unit Testing]] | | Not started |
+| 9 | [[Code Review Tools and Findings]] | | In progress: setup and findings to add |
+| 10 | [[Git Usage]] | | In progress: screenshots to add |
+| 11 | [[Unit Testing]] | | In progress: test cases and coverage to add |
 | 12 | [[Team Member Contributions]] | All | Not started |
 
 ## Team
