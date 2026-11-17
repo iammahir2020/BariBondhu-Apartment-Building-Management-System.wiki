@@ -10,40 +10,61 @@ Board: [Apartment Building Manager – CSE 451](https://trello.com/b/eChz8VrJ) (
 
 ### Board overview
 
+![Trello board on 17 November 2026](images/trello-discord/trello-board-2026-11-17.png)
+
+The board has a **TODO / Doing / Done** set of lists for each phase of the project: SRS, User Story, SDS, Decisions
+and UI Design. Each card shows its members, due date and checklist progress, so anyone can see at a glance who is
+doing what and how far along it is.
+
+On 17 November every TODO and Doing list is empty: 14 SRS cards, 6 user story cards, 8 SDS cards, 5 decision cards and
+the UI prototype card are all in Done.
+
+### The board a week earlier
+
 ![Trello board on 10 November 2026](images/trello-discord/trello-board-2026-11-10.png)
 
-The board has a **TODO / Doing / Done** set of lists for each phase of the project: SRS, User Story, SDS and
-Decisions, with UI Design added later. Each card shows its members, due date and checklist progress (for example
-4/5 or 5/5), so anyone can see at a glance who is doing what and how far along it is.
-
-This screenshot is from 10 November. The SRS, user story and decision cards are in their Done lists. Three SDS cards
-are still in **TODO (SDS)** with red, overdue dates: the Security Guard part, the merged DFD and the final consistency
-check were not finished yet.
-
-### A card from start to finish
+On 10 November three SDS cards were still in **TODO (SDS)** with red, overdue dates: the Security Guard part, the
+merged DFD and the final consistency check.
 
 ![Final SDS consistency check card on 10 November, still in TODO](images/trello-discord/trello-card-sds-check-todo.png)
 
-On 10 November the *Final SDS consistency check* card was still in **TODO (SDS)**: all five members on it, due date
-overdue, and its four-item checklist (same story IDs, same state names, one diagram style, one narrative format) at
-0%. The card's history shows it was moved from **TODO (SDS)** to **Done (SDS)** and marked complete on
-15 November 2026 at 3:30 pm, once every SDS part had been checked against the SRS.
+The *Final SDS consistency check* card had all five members on it and a four-item checklist (same story IDs, same
+state names, one diagram style, one narrative format) at 0%.
 
-### Cards with members, due dates and checklists
+![SDS lists on 17 November](images/trello-discord/trello-sds-lists-2026-11-17.png)
 
-![Write user stories – Resident card](images/trello-discord/trello-card-user-stories-resident.png)
+By 17 November all three had moved to **Done (SDS)**, along with the new System Administrator card. The consistency
+check card was moved from TODO (SDS) to Done (SDS) on 15 November at 3:30 pm, once every SDS part had been checked
+against the SRS.
 
-Each member had a card for their own user class. This is the Resident one: one member, a due date marked
-**Complete**, and a checklist named *SRS parts for this user* listing the five things each member had to write
-(stories with confirmation, user class entry, user needs, risks, NFRs), all ticked. The activity log on the right
-records when the card was created.
+### Each member moves their own cards
+
+Every member had a card for their own user class with the same checklist, *SRS parts for this user*: stories with
+confirmation (3.1), user class entry (2.1), user needs (2.2), 1–2 risks (1.5) and NFRs (3.2). The activity log on each
+card shows its owner moving it along and ticking items off as the work got done.
+
+![Activity log of the Building Manager user stories card](images/trello-discord/trello-activity-building-manager.png)
+
+Nishi (Building Manager) moved her card from TODO to **Doing** on 12 October, ticked the risks on 13 October, the user
+class entry and user needs on 14 October and the stories on 16 October, and moved it to **Done** on 17 October.
+
+![Activity log of the Security Guard user stories card](images/trello-discord/trello-activity-security-guard.png)
+
+Tawhid (Security Guard) moved his card to **Doing** on 11 October, ticked the stories the same afternoon, un-ticked
+them again while he was still working on them, and finished the remaining items and moved the card to **Done** on
+16 October.
+
+![Activity log of the Resident user stories card](images/trello-discord/trello-activity-resident.png)
+
+Mahir (Resident) moved his card to **Doing** on 10 October, finished all five checklist items on 14 October and moved
+it to **Done** the same evening.
+
+### Meetings and decisions on cards
 
 ![Team meeting card with four members](images/trello-discord/trello-card-team-meeting.png)
 
 Team meetings are cards too. *Team meeting: review and finalise all user stories* has four members on it and the
 meeting's date (11 October) as its due date, marked Complete, so the board also records when we met.
-
-### Decisions recorded on cards
 
 ![Decision card for the programming language and frameworks](images/trello-discord/trello-card-decision-language.png)
 

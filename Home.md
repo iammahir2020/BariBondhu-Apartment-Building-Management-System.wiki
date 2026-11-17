@@ -9,7 +9,7 @@ Each section of the final report has its own page here. Use the sidebar to move 
 |---|---|---|---|
 | 1 | [[Software Requirements Specification]] | All | Done |
 | 2 | [[Software Design Specification]] | All | Done |
-| 3 | [[Trello and Discord Usage]] | | In progress: current board screenshot and Toggl to add |
+| 3 | [[Trello and Discord Usage]] | | In progress: Toggl to decide |
 | 4 | [[Architectural Pattern]] | | In progress: diagram to add |
 | 5 | [[Coding Standards]] | | In progress: error-handling rules to add |
 | 6 | [[Source Code Documentation Tool]] | | In progress: generated output to add |
