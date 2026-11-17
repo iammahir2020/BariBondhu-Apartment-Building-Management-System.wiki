@@ -111,6 +111,3 @@ MongoDB, and Supabase Auth instead of Auth.js.
 `#general` is also where we sort out how work gets into the repository. The GitHub collaborator invitation was shared
 on 11 November. On 13–14 November Ayesha (Shasiqa on Discord) asked where to put her Committee Member SDS work, was told to add a folder
 for her user class in the SDS folder, and shared her document and diagrams.
-
-## 3.3 Time tracking (Toggl)
-_If used._
