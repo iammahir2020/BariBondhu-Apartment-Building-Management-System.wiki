@@ -45,28 +45,28 @@ card shows its owner moving it along and ticking items off as the work got done.
 
 ![Activity log of the Building Manager user stories card](images/trello-discord/trello-activity-building-manager.png)
 
-Nishi (Building Manager) moved her card from TODO to **Doing** on 12 October, ticked the risks on 13 October, the user
+Nishi (Building Manager) moved the card from TODO to **Doing** on 12 October, ticked the risks on 13 October, the user
 class entry and user needs on 14 October and the stories on 16 October, and moved it to **Done** on 17 October.
 
 ![Activity log of the Security Guard user stories card](images/trello-discord/trello-activity-security-guard.png)
 
-Tawhid (Security Guard) moved his card to **Doing** on 11 October, ticked the stories the same afternoon, un-ticked
-them again while he was still working on them, and finished the remaining items and moved the card to **Done** on
+Tawhid (Security Guard) moved the card to **Doing** on 11 October, ticked the stories the same afternoon, un-ticked
+them again while the work was still going on, and finished the remaining items and moved the card to **Done** on
 16 October.
 
 ![Activity log of the Committee Member user stories card](images/trello-discord/trello-activity-committee-member.png)
 
-Ayesha (Committee Member) moved her card to **Doing** on 16 October, ticked all five checklist items on 22 October and
+Ayesha (Committee Member) moved the card to **Doing** on 16 October, ticked all five checklist items on 22 October and
 moved it to **Done** the same evening.
 
 ![Activity log of the Maintenance Staff user stories card](images/trello-discord/trello-activity-maintenance-staff.png)
 
-Adika (Maintenance Staff) moved her card from Doing to **Done** on 25 October and ticked all five checklist items a
+Adika (Maintenance Staff) moved the card from Doing to **Done** on 25 October and ticked all five checklist items a
 couple of minutes later.
 
 ![Activity log of the Resident user stories card](images/trello-discord/trello-activity-resident.png)
 
-Mahir (Resident) moved his card to **Doing** on 10 October, finished all five checklist items on 14 October and moved
+Mahir (Resident) moved the card to **Doing** on 10 October, finished all five checklist items on 14 October and moved
 it to **Done** the same evening.
 
 ### Meetings and decisions on cards
@@ -95,7 +95,7 @@ is for everything else, and the *Project discussion* voice channel is for calls.
 
 When the SRS parts were being combined (9 November), the changes for v1.2 were posted in `#srs` with a list of what
 each member had to check in their own part: Nishi (Building Manager), Adika (Maintenance), Tawhid (Security Guard) and
-Ayesha (Committee Member). Nishi replied the same day that she was fixing her part ("Vaiya ami amar part ta thik kore
+Ayesha (Committee Member). Nishi replied the same day: "I'm fixing my part" ("Vaiya ami amar part ta thik kore
 dicchi").
 
 ### Tracking progress in #use-case
@@ -119,5 +119,5 @@ MongoDB, and Supabase Auth instead of Auth.js.
 ![Coordinating uploads to GitHub in general](images/trello-discord/discord-general-coordination.png)
 
 `#general` is also where we sort out how work gets into the repository. The GitHub collaborator invitation was shared
-on 11 November. On 13–14 November Ayesha (Shasiqa on Discord) asked where to put her Committee Member SDS work, was told to add a folder
-for her user class in the SDS folder, and shared her document and diagrams.
+on 11 November. On 13–14 November Ayesha (Shasiqa on Discord) asked where to put the Committee Member SDS work, was told to add a folder
+for that user class in the SDS folder, and then shared the document and diagrams.
