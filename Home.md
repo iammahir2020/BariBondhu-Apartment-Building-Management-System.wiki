@@ -13,8 +13,8 @@ Each section of the final report has its own page here. Use the sidebar to move 
 | 4 | [[Architectural Pattern]] | | In progress: diagram to add |
 | 5 | [[Coding Standards]] | | In progress: error-handling rules to add |
 | 6 | [[Source Code Documentation Tool]] | | In progress: generated output to add |
-| 7 | [[UI Design]] | | Not started |
-| 8 | [[Nielsen Usability Heuristics]] | | Not started |
+| 7 | [[UI Design]] | | In progress: prototype done, real-app screenshots to add |
+| 8 | [[Nielsen Usability Heuristics]] | | In progress: prototype evaluated and fixed, real app to check |
 | 9 | [[Code Review Tools and Findings]] | | In progress: setup and findings to add |
 | 10 | [[Git Usage]] | | In progress: screenshots to add |
 | 11 | [[Unit Testing]] | | In progress: test cases and coverage to add |
