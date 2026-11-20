@@ -10,14 +10,14 @@ Each section of the final report has its own page here. Use the sidebar to move 
 | 1 | [[Software Requirements Specification]] | All | Done |
 | 2 | [[Software Design Specification]] | All | Done |
 | 3 | [[Trello and Discord Usage]] | | Done |
-| 4 | [[Architectural Pattern]] | | In progress: diagram to add |
-| 5 | [[Coding Standards]] | | In progress: error-handling rules to add |
-| 6 | [[Source Code Documentation Tool]] | | In progress: generated output to add |
+| 4 | [[Architectural Pattern]] | | Done |
+| 5 | [[Coding Standards]] | | Done |
+| 6 | [[Source Code Documentation Tool]] | | Done |
 | 7 | [[UI Design]] | | In progress: prototype done, real-app screenshots to add |
 | 8 | [[Nielsen Usability Heuristics]] | | In progress: prototype evaluated and fixed, real app to check |
-| 9 | [[Code Review Tools and Findings]] | | In progress: setup and findings to add |
-| 10 | [[Git Usage]] | | In progress: screenshots to add |
-| 11 | [[Unit Testing]] | | In progress: test cases and coverage to add |
+| 9 | [[Code Review Tools and Findings]] | | Done: five findings from the project skeleton; more will come from feature pull requests |
+| 10 | [[Git Usage]] | | Done: updated as the work continues |
+| 11 | [[Unit Testing]] | | In progress: log-in and shared code tested (318 tests); feature tests to add |
 | 12 | [[Team Member Contributions]] | All | Not started |
 
 ## Team
@@ -26,7 +26,7 @@ Each section of the final report has its own page here. Use the sidebar to move 
 |---|---|
 | Mahir Al Kamal | Resident |
 | Jannatul Ferdus Nishi | Building Manager |
-| Tawhid | Security Guard |
+| Tawhid Moslim | Security Guard |
 | Ayesha Siddiqa | Committee Member |
 | Adika Rahman | Maintenance Staff |
 
