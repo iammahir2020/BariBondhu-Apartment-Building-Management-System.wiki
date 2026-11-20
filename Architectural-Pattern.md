@@ -76,7 +76,7 @@ How a request moves through the layers:
 
 ```mermaid
 flowchart LR
-  V["View<br/>src/app/&lt;role&gt;/ pages<br/>src/components/"] -->|fetch /api/...| C["Controller<br/>src/app/api/&lt;resource&gt;/route.ts"]
+  V["View<br/>src/app/[role]/ pages<br/>src/components/"] -->|fetch /api/...| C["Controller<br/>src/app/api/[resource]/route.ts"]
   C -->|requireRole first| P["Permissions<br/>src/lib/permissions.ts"]
   C -->|calls| S["Service<br/>src/services/<br/>business rules"]
   S -->|small interfaces| A["Adapters<br/>src/lib/adapters/"]
@@ -91,7 +91,7 @@ The packages and what depends on what:
 ```mermaid
 flowchart TB
   subgraph view [View]
-    pages["app/&lt;role&gt;/, app/login/ ..."]
+    pages["app/[role]/, app/login/ ..."]
     components["components/"]
   end
   subgraph controller [Controller]
