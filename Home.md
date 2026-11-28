@@ -18,7 +18,7 @@ Each section of the final report has its own page here. Use the sidebar to move 
 | 9 | [[Code Review Tools and Findings]] | | In progress: five findings from the project skeleton; findings from the feature pull requests to add |
 | 10 | [[Git Usage]] | | Done: 108 pull requests and 105 branches up to 28 Nov |
 | 11 | [[Unit Testing]] | | Done: 2,028 tests in 132 files, 94% statement coverage |
-| 12 | [[Team Member Contributions]] | All | In progress: Nishi's part written; the other four to add |
+| 12 | [[Team Member Contributions]] | All | In progress: Mahir, Nishi and Ayesha written; Tawhid and Adika to add |
 
 ## Team
 
