@@ -114,6 +114,8 @@ export interface LoginAttemptStore {
 SonarCloud flagged Tawhid's guest pass check (#91) for calling `reduce` without an initial value, which throws on an
 empty list. He fixed it the same evening in #92 by giving it a starting value, before the code was used anywhere.
 
+![SonarCloud flagging the reduce() call in guestPassCheckService.ts on PR #91](images/code-review/sonarcloud-pr91-reduce.png)
+
 ### Finding 7: the coverage gate counted the seed scripts (#38)
 
 On 22 November SonarCloud changed how it chooses files and started counting `code/scripts/`, the demo-data scripts,
@@ -126,6 +128,8 @@ Our build treats every TypeDoc warning as an error. On 28 November two merged pu
 unexported and two store methods without comments, so every build on `main` failed after #101. #104 added the missing
 comments and exported the type, and `main` went green again. Since then I run `npx typedoc` before every merge.
 
+![The failed build on main: lint, typecheck and tests passed, the documentation step failed](images/code-review/actions-main-typedoc-failure.png)
+
 ### Finding 9: accessibility issues in the built app (28 November)
 
 The axe check on the real app (see [[Nielsen Usability Heuristics]]) found low-contrast text on the two shift pages,
@@ -134,6 +138,12 @@ All were fixed in one pull request: theme colours instead of hard-coded greys an
 cards instead of a table on phones, wrapping rows, and one rule in the app frame that lets every page shrink to the
 screen. A re-check of 30 pages afterwards found no axe issues; one page, the manager's Monthly bills, still scrolls
 sideways at 150% text on a phone.
+
+SonarCloud also caught a gap in that pull request's first version: the colour fixes changed the guard and manager
+shift screens, which had no component tests, so the quality gate refused it with 0% coverage on new code. We added
+tests for both screens instead of excluding them, and the gate passed.
+
+![SonarCloud's quality gate failing the first commit of the fix on coverage](images/code-review/sonarcloud-pr109-coverage-gate.png)
 
 ## 9.4 Peer reviews on pull requests
 

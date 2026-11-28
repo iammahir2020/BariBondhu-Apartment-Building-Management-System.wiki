@@ -22,7 +22,7 @@ Bad:  loginForm.tsx   AuthService.ts   type guestPasses /api/session
 ## 5.2 Formatting
 
 Nobody formats code by hand. Prettier formats every file on save in VS Code, and again on commit, so everyone's code
-looks the same and reviews only show real changes. Our settings (`code/.prettierrc`):
+looks the same and reviews only show real changes. Our settings (`code/.prettierrc.json`):
 
 | Setting | Value | Why |
 |---|---|---|
@@ -31,6 +31,30 @@ looks the same and reviews only show real changes. Our settings (`code/.prettier
 | Quotes | Single quotes in TypeScript, double quotes in JSX attributes | Matches the Next.js examples |
 | Trailing commas | Everywhere | A new line in a list changes one line in the diff, not two |
 | Semicolons | Always | No surprises from automatic semicolon insertion |
+
+```json
+{
+  "printWidth": 100,
+  "tabWidth": 2,
+  "useTabs": false,
+  "singleQuote": true,
+  "jsxSingleQuote": false,
+  "trailingComma": "all",
+  "semi": true,
+  "endOfLine": "auto"
+}
+```
+
+What it does to a line someone typed by hand:
+
+```ts
+// Before
+const pass = {guestName: "Rafiq Hasan", guestCount: 3, startsAt, endsAt}
+
+// After Prettier: single quotes, spaces inside braces, a semicolon,
+// and a trailing comma once the object is split over several lines
+const pass = { guestName: 'Rafiq Hasan', guestCount: 3, startsAt, endsAt };
+```
 
 ## 5.3 Comments
 
@@ -101,6 +125,28 @@ A function that can fail says so with `@throws` in its TSDoc comment, naming the
 - Models in `src/models/`, API routes in `src/app/api/`, pages in `src/app/<role>/`.
 - Tests sit next to the code they test: `authService.ts` and `authService.test.ts`.
 
+```text
+code/src/
+├── app/
+│   ├── api/guard/guest-passes/exit/route.ts    controller: role check, parse, call the service
+│   └── guard/inside/page.tsx                   page: only calls the API
+├── components/guestPasses/VisitorsInside.tsx   view
+├── services/
+│   ├── guestExitService.ts                     business rules, no database
+│   └── guestExitService.test.ts                its tests, next to it
+├── lib/adapters/guestVisitAdapters.ts          the database version of what the service needs
+└── models/VisitExit.ts                         the table
+```
+
+A route wires them together, so the rule itself never imports the database:
+
+```ts
+import { databaseGuestExitStore } from '@/lib/adapters/guestVisitAdapters';
+import { recordGuestExit } from '@/services/guestExitService';
+
+const result = await recordGuestExit(databaseGuestExitStore(db), { passId, guardId: actor.id, guestsOut });
+```
+
 The full layout is in [[Architectural Pattern]].
 
 ## 5.6 Enforcement
@@ -111,6 +157,20 @@ The full layout is in [[Architectural Pattern]].
 | On commit | A pre-commit hook (husky and lint-staged) runs ESLint and Prettier on the changed files |
 | Before a pull request | `npm run lint`, `npm run typecheck`, `npm test` and `npm run docs` must all pass |
 | On the pull request | GitHub Actions runs the same four checks, SonarCloud's quality gate must pass, and one teammate must approve before it merges into `main` |
+
+The commit hook (`code/.husky/pre-commit`) and what it runs (`code/package.json`):
+
+```sh
+cd code
+npx lint-staged
+```
+
+```json
+"lint-staged": {
+  "*.{ts,tsx}": ["eslint --fix", "prettier --write"],
+  "*.{json,css,mjs}": "prettier --write"
+}
+```
 
 The same rules are in `CONTRIBUTING.md`, the developer guide `code/README.md`, and `code/AGENTS.md` for anyone working
 with an AI coding assistant.
