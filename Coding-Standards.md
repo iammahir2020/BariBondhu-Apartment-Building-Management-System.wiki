@@ -172,5 +172,4 @@ npx lint-staged
 }
 ```
 
-The same rules are in `CONTRIBUTING.md`, the developer guide `code/README.md`, and `code/AGENTS.md` for anyone working
-with an AI coding assistant.
+The same rules are in `CONTRIBUTING.md` and the developer guide `code/README.md`.

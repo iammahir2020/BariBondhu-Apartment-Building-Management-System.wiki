@@ -183,7 +183,7 @@ Prepared the Committee Member sections of the Software Design Specification (SDS
 
 Contributed to the Maintenance Staff workflows and feature implementation, including maintenance ticket management, emergency contacts, and in-app notifications.
 
-#### Feature 14 — Ticket Management (MS-01 and MS-02)
+#### Feature 14 — Ticket Management (MNT-01 to MNT-04)
 
 - Implemented assigned-ticket functionality for Maintenance Staff.
 - Built the My Tickets functionality and related service and adapter logic.

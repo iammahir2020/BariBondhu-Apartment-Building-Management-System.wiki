@@ -160,9 +160,6 @@ The project skeleton (PR #21) was reviewed by four members. Adika, Nishi and Aye
 
 ![Reviews and approvals on PR #21](images/code-review/pr21-reviews.png)
 
-GitHub Copilot's automatic review couldn't run on that pull request, and it doesn't count as the teammate review
-anyway: a person must approve.
-
 From 21 November, as the features came in, 49 of the 107 merged pull requests had a review from a teammate: Mahir
 gave 34 reviews (9 asking for changes, for example on the bill pull requests #49, #50 and #58 to #60), Nishi 14, Adika
 10, Ayesha 6 and Tawhid 6. A change request was answered with a new commit on the same branch, and the reviewer
