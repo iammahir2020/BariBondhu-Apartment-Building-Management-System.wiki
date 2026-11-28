@@ -9,7 +9,7 @@ Each section of the final report has its own page here. Use the sidebar to move 
 |---|---|---|---|
 | 1 | [[Software Requirements Specification]] | All | Done |
 | 2 | [[Software Design Specification]] | All | Done |
-| 3 | [[Trello and Discord Usage]] | | In progress: planning phase done; the Sprint 1 and 2 boards to add |
+| 3 | [[Trello and Discord Usage]] | | Done: the planning boards and the Sprint 1 and 2 boards (a board screenshot to add) |
 | 4 | [[Architectural Pattern]] | | Done |
 | 5 | [[Coding Standards]] | | Done |
 | 6 | [[Source Code Documentation Tool]] | | Done |

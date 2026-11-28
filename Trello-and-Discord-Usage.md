@@ -83,6 +83,30 @@ card above is the language and frameworks decision, with all five members on it 
 full write-up is in `docs/decisions.md` and on the [[Architectural Pattern]], [[Coding Standards]] and
 [[Source Code Documentation Tool]] pages.
 
+### The sprint boards for the code (21–28 November)
+
+<!-- Screenshot: the board with the Sprint 1 and Sprint 2 lists on 28 November -->
+
+When coding started we added a **To do / Doing / Review / Done** set of lists for each of the two sprints: Sprint 1
+from 21 November and Sprint 2 from 25 November, with 28 November as a buffer day before the demo. Every ticket in
+`docs/sprint-plan/feature-tickets.md` is one card, named with its ticket ID, for example *BB-1802 Service: record an
+exit · Exit and visitors inside*. Each card's description gives the owner, the feature and its stories, the start and
+due dates, the tickets it waits for, and who reviews the feature's pull request, and each member has a coloured label.
+
+The cards follow the work. A member moves a card to **Doing** when they start the ticket, to **Review** when its pull
+request is open, with the pull request's link in a comment, and to **Done** when it is merged. Every night at 23:00 we
+met on Discord for a short stand-up (what I finished, what I start next, what blocks me) with the board open.
+
+On 28 November the two sprints have **155 cards**: 88 done in Sprint 1 and 56 in Sprint 2, and nothing left in Doing
+or Review. The 11 still in Sprint 2 · To do are the features we left out of Release 1 to finish the rest for the demo
+(announcements, BB-2104 to BB-2109, and reporting an extra problem, BB-1502 to BB-1505) and the demo rehearsal card,
+BB-0009, for 29 November.
+
+The board also recorded a handover. On 28 November the guest exit and Visitors inside tickets (BB-1802 to BB-1806)
+were still in To do, so Mahir took them over from Tawhid to finish the gate flow for the demo. He wrote on BB-1802
+why and what it built on, moved the cards through Doing and Review with the pull request's link (#107) on BB-1806, and
+to Done once it merged.
+
 ## 3.2 Discord
 
 Server: **Swe project**. Under *Information* there is one channel per part of the project: `#srs`, `#user-story`,
