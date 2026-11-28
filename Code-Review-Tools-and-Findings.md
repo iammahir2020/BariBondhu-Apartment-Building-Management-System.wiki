@@ -109,6 +109,32 @@ export interface LoginAttemptStore {
 }
 ```
 
+### Finding 6: `reduce` without a starting value (Reliability, feature PR #92)
+
+SonarCloud flagged Tawhid's guest pass check (#91) for calling `reduce` without an initial value, which throws on an
+empty list. He fixed it the same evening in #92 by giving it a starting value, before the code was used anywhere.
+
+### Finding 7: the coverage gate counted the seed scripts (#38)
+
+On 22 November SonarCloud changed how it chooses files and started counting `code/scripts/`, the demo-data scripts,
+as untested new code. Three pull requests failed the 80% gate for code that holds no rules. We added the scripts to
+`sonar.coverage.exclusions` (#38), the same list Jest leaves out, and the gate measured the real code again.
+
+### Finding 8: documentation warnings broke the build on `main` (#104)
+
+Our build treats every TypeDoc warning as an error. On 28 November two merged pull requests left a props type
+unexported and two store methods without comments, so every build on `main` failed after #101. #104 added the missing
+comments and exported the type, and `main` went green again. Since then I run `npx typedoc` before every merge.
+
+### Finding 9: accessibility issues in the built app (28 November)
+
+The axe check on the real app (see [[Nielsen Usability Heuristics]]) found low-contrast text on the two shift pages,
+an unnamed side region on the manager's Expenses page, and pages that scrolled sideways at 360 px or at 150% text.
+All were fixed in one pull request: theme colours instead of hard-coded greys and ambers, a name for the form panel,
+cards instead of a table on phones, wrapping rows, and one rule in the app frame that lets every page shrink to the
+screen. A re-check of 30 pages afterwards found no axe issues; one page, the manager's Monthly bills, still scrolls
+sideways at 150% text on a phone.
+
 ## 9.4 Peer reviews on pull requests
 
 Nobody pushes to `main` directly. Every change goes through a pull request:
@@ -126,3 +152,8 @@ The project skeleton (PR #21) was reviewed by four members. Adika, Nishi and Aye
 
 GitHub Copilot's automatic review couldn't run on that pull request, and it doesn't count as the teammate review
 anyway: a person must approve.
+
+From 21 November, as the features came in, 49 of the 107 merged pull requests had a review from a teammate: Mahir
+gave 34 reviews (9 asking for changes, for example on the bill pull requests #49, #50 and #58 to #60), Nishi 14, Adika
+10, Ayesha 6 and Tawhid 6. A change request was answered with a new commit on the same branch, and the reviewer
+approved it before the merge.

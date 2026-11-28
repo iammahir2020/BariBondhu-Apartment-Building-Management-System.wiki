@@ -108,18 +108,18 @@ We repeated the checks on the real app, logged in as each user class with the de
 
 23 of the 26 screens had no axe issue.
 
-| Issue | Impact | Screen | What it is |
-|---|---|---|---|
-| Text contrast too low | Serious | Guard: My shifts (3 places) | Grey hint text (`text-gray-500`) on white is below 4.5:1 |
-| Text contrast too low | Serious | Manager: Guard shifts (2 places) | The amber "No guard planned" text on its light amber box |
-| Landmark not unique | Moderate | Manager: Expenses | The page's form panel is a second unnamed side region next to the side menu, so a screen reader can't tell them apart |
+| Issue | Impact | Screen | What it is | Status |
+|---|---|---|---|---|
+| Text contrast too low | Serious | Guard: My shifts (3 places) | Grey hint text (`text-gray-500`) on white is below 4.5:1 | Fixed: the theme's muted text colour |
+| Text contrast too low | Serious | Manager: Guard shifts (2 places) | The amber "No guard planned" text on its light amber box | Fixed: the theme's warning colours, as on the badges |
+| Landmark not unique | Moderate | Manager: Expenses | The page's form panel is a second unnamed side region next to the side menu, so a screen reader can't tell them apart | Fixed: the panel is named after its heading |
 
 ### 360 px and 150% text
 
 | Check | Result |
 |---|---|
-| 360 px, all 26 screens | No sideways scrolling, except **Manager: Expenses**, whose table doesn't turn into cards on a phone |
-| 150% text, 18 phone screens | No sideways scrolling, except **Committee: Charge rates** and **Committee: Approve expenses** |
+| 360 px, all 26 screens | No sideways scrolling, except **Manager: Expenses**, whose table didn't turn into cards on a phone. Fixed: one card per expense on phones |
+| 150% text, 18 phone screens | No sideways scrolling, except **Committee: Charge rates** and **Committee: Approve expenses**. Fixed: the amount box and the Approve and Reject buttons wrap onto a new line when there's no room |
 | Emergency button at 150% text | Fully visible on every screen. The fix from the prototype (7 and 8 in 8.3) holds in the real app |
 
 ### Against the 10 heuristics
@@ -142,3 +142,10 @@ home, so a guard no longer lands on the Resident home (3 in 8.3), although it go
 they came from. The Bangla switch on every screen (2 and 10 in 8.3) is still open: it moved to a later release with
 SRS v1.7, and the guard screens are in English until then.
 
+### After the fixes
+
+We fixed the issues above in one pull request and checked again, this time on 30 screens and with 150% text on the
+manager and administrator screens as well. axe found **no issues on any of the 30**. Two more manager screens, Guard
+shifts and Fund summary, turned out to scroll sideways at 150% text on a phone; both were fixed in the same pull
+request, by letting their date fields shrink and by one rule in the app frame that lets every page shrink to the
+screen. One is still open: the manager's **Monthly bills** page scrolls sideways at 150% text on a phone.
