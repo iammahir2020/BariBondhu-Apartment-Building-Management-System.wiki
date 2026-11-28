@@ -2,8 +2,8 @@
 
 These screens are from our clickable prototype (`docs/ui-prototype/` in the repository). We designed every key screen
 for all six user classes before writing code, so the team agreed on layouts, wording and flows first. The real app is
-built from these designs with shadcn/ui and Tailwind CSS. Screenshots of the built screens will be added as each
-feature is finished.
+built from these designs with shadcn/ui and Tailwind CSS. Sections 7.3 to 7.9 show the prototype; section 7.10 shows
+the same screens in the built app on 28 November, and what changed between the two.
 
 To try the prototype, open `docs/ui-prototype/index.html` in a browser. Links follow the real journeys, for example
 Home → Pay → Receipt, or guest pass code → Pass valid → Record entry.
@@ -165,3 +165,121 @@ to the current one.</td></tr>
 
 **Building setup.** A three-step setup: the building, its blocks and flats (with a preview of the flat numbers), and
 the manager's account. If the manager leaves, the administrator replaces the account and all past records are kept.
+
+## 7.10 The built app
+
+Screenshots of the real app on 28 November, logged in with the demo accounts. Phone screens are 390 px wide; the
+manager and administrator screens are at a laptop's 1280 px, where the dark side menu appears. On a phone, the same
+pages use the top bar and the bottom menu instead.
+
+### What changed from the prototype
+
+- **Bangla moved to a later release.** In SRS v1.7 we moved Bangla out of Release 1 to finish every feature in English
+  first. The language button is still in the top bar on every screen and says that Bangla is coming. This also means
+  the guard screens are in English for now, which goes against the "Bangla first at the gate" goal in 7.1.
+- **The guard types the code.** The gate screen has a code field instead of the big keypad and QR scan, and no Switch
+  guard button; each guard logs in on the gate phone. The guard has three tabs: Check a pass, Inside and My shifts.
+- **Left out of Release 1:** announcements (the manager page and the pinned notice on the resident home), the cash and
+  bank payment claims (residents pay online through the simulated gateway), the maintenance staff's "Report an extra
+  problem", and the committee's feedback rating. The administrator's building setup is read-only, since the building
+  was set up once for the demo.
+- **Added while building:** a notifications bell with an unread count on every screen and a Notifications page, the
+  list of a household's guest passes under the new pass form, grey loading placeholders shaped like the content, and
+  the Inside tab for the guard.
+
+### Resident
+
+<table>
+<tr><td><img src="images/ui-design/app/resident-home.png" width="240" alt="Resident home"></td>
+<td><img src="images/ui-design/app/resident-dues.png" width="240" alt="Dues"></td>
+<td><img src="images/ui-design/app/resident-guest-passes.png" width="240" alt="New guest pass and Your passes"></td></tr>
+<tr><td><b>Home.</b> This month's bill, quick actions for a new guest pass and a fault report, and the latest pass
+and repair.</td>
+<td><b>Dues.</b> Each bill with its charges; a paid one links to its receipt.</td>
+<td><b>Guests.</b> The new pass form, with the household's passes below it: open ones first, then earlier ones.</td></tr>
+<tr><td><img src="images/ui-design/app/resident-guest-pass-code.png" width="240" alt="Guest pass"></td>
+<td><img src="images/ui-design/app/resident-report-fault.png" width="240" alt="Report a fault"></td>
+<td><img src="images/ui-design/app/resident-tickets.png" width="240" alt="Repairs"></td></tr>
+<tr><td><b>Guest pass.</b> The code and QR code, Share and Cancel, and "2 of 3 guests came in" once the guard records
+the entry.</td>
+<td><b>Report a fault.</b> The emergency buttons first, then the same choices as the prototype.</td>
+<td><b>Repairs.</b> The open ticket with its progress steps, and the others below it.</td></tr>
+<tr><td><img src="images/ui-design/app/resident-fund.png" width="240" alt="Fund summary"></td>
+<td><img src="images/ui-design/app/shared-notifications.png" width="240" alt="Notifications"></td>
+<td><img src="images/ui-design/app/shared-emergency.png" width="240" alt="Emergency numbers"></td></tr>
+<tr><td><b>Fund summary.</b> Totals only, never which flats owe money. It says "Not ready yet" until the manager
+publishes a month.</td>
+<td><b>Notifications.</b> Ticket changes and guest arrivals, newest first; the bell shows how many are unread.</td>
+<td><b>Emergency numbers.</b> 999 first, then the building numbers the manager keeps up to date.</td></tr>
+</table>
+
+### Security Guard
+
+<table>
+<tr><td><img src="images/ui-design/app/guard-check-pass.png" width="240" alt="Check a pass"></td>
+<td><img src="images/ui-design/app/guard-visitors-inside.png" width="240" alt="Visitors inside"></td>
+<td><img src="images/ui-design/app/guard-shifts.png" width="240" alt="My shifts"></td></tr>
+<tr><td><b>Check a pass.</b> The code, then the pass details with how many can still come in, and the entry form
+below (with "Entered later" for the paper register).</td>
+<td><b>Inside.</b> Every pass with guests still inside, Overstayed ones first, with Record exit on each.</td>
+<td><b>My shifts.</b> The guard's shifts for the next 7 days, with the current one marked On duty.</td></tr>
+</table>
+
+### Building Manager
+
+![Manager dashboard](images/ui-design/app/manager-dashboard.png)
+
+**Dashboard.** "Needs you now" with late and overdue tickets, then this month's collection, open tickets, expenses
+waiting for the committee and the fund summary. Each card opens its page.
+
+![Monthly bills](images/ui-design/app/manager-bills.png)
+
+**Monthly bills.** Make a month's bills, then filter by month and status; each row shows the block and flat.
+
+![Ticket details](images/ui-design/app/manager-tickets.png)
+
+**Tickets.** The list with late and overdue tickets marked, and the selected ticket's details, history and work notes.
+
+![Guard shifts](images/ui-design/app/manager-shifts.png)
+
+**Guard shifts.** The next 7 days with uncovered periods, the planned shifts, and the form to add one.
+
+![Expenses](images/ui-design/app/manager-expenses.png)
+
+**Expenses.** Every expense with its status, and the form to record one for the committee to approve.
+
+![Fund summary](images/ui-design/app/manager-fund.png)
+
+**Fund summary.** The opening balance for the committee to approve, and publishing a month once it has ended.
+
+![Emergency numbers](images/ui-design/app/manager-emergency.png)
+
+**Emergency numbers.** The manager edits the guard-desk and manager numbers; 999 is fixed.
+
+### Committee Member
+
+<table>
+<tr><td><img src="images/ui-design/app/committee-home.png" width="240" alt="Committee home"></td>
+<td><img src="images/ui-design/app/committee-expenses.png" width="240" alt="Approve expenses"></td>
+<td><img src="images/ui-design/app/committee-rates.png" width="240" alt="Charge rates"></td></tr>
+<tr><td><b>Home.</b> Expenses waiting for a decision, the current charge rates and the fund summary.</td>
+<td><b>Approve expenses.</b> Approve or reject each one; rejecting asks for a reason.</td>
+<td><b>Charge rates.</b> The current rates, new rates with the meeting date, and the full history.</td></tr>
+</table>
+
+### Maintenance Staff
+
+<table>
+<tr><td><img src="images/ui-design/app/maintenance-tickets.png" width="240" alt="My tickets"></td>
+<td><img src="images/ui-design/app/maintenance-ticket-detail.png" width="240" alt="Ticket details"></td><td></td></tr>
+<tr><td><b>My tickets.</b> Only the tickets assigned to this staff member, with place, category, priority and due
+date.</td>
+<td><b>Ticket details.</b> The manager's instructions and when someone is home, then Start work, Put on hold (with a
+reason) or Mark as fixed, and work notes.</td><td></td></tr>
+</table>
+
+### System Administrator
+
+![Building setup](images/ui-design/app/admin-setup.png)
+
+**Building setup.** The building, its blocks and flats, and the manager's account, read-only in Release 1.

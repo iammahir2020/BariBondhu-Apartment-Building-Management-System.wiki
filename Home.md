@@ -13,8 +13,8 @@ Each section of the final report has its own page here. Use the sidebar to move 
 | 4 | [[Architectural Pattern]] | | Done |
 | 5 | [[Coding Standards]] | | Done |
 | 6 | [[Source Code Documentation Tool]] | | Done |
-| 7 | [[UI Design]] | | In progress: prototype done, real-app screenshots to add |
-| 8 | [[Nielsen Usability Heuristics]] | | In progress: prototype evaluated and fixed, real app to check |
+| 7 | [[UI Design]] | | Done: the prototype and 26 screens of the built app |
+| 8 | [[Nielsen Usability Heuristics]] | | Done: prototype evaluated and fixed; built app checked on 28 Nov with 5 issues found |
 | 9 | [[Code Review Tools and Findings]] | | In progress: five findings from the project skeleton; findings from the feature pull requests to add |
 | 10 | [[Git Usage]] | | Done: 108 pull requests and 105 branches up to 28 Nov |
 | 11 | [[Unit Testing]] | | Done: 2,028 tests in 132 files, 94% statement coverage |
