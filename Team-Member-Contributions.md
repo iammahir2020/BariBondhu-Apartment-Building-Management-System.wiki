@@ -142,4 +142,44 @@ Prepared the Committee Member sections of the Software Design Specification (SDS
 - Reviewed the Ticket Management (Feature 13) pull requests.
 - Wrote test cases for CM-01, BM-08, CM-02, BM-12, and RES-05, and unit tests for the services and fund pages.
 
+
 ### Adika Rahman
+
+#### Requirements and Design
+
+Contributed to the Maintenance Staff workflows and feature implementation, including maintenance ticket management, emergency contacts, and in-app notifications.
+
+#### Feature 14 — Ticket Management (MS-01 and MS-02)
+
+- Implemented assigned-ticket functionality for Maintenance Staff.
+- Built the My Tickets functionality and related service and adapter logic.
+- Implemented ticket detail functionality and work-note submission.
+- Worked on ticket status handling, including In progress, On hold, and Fixed.
+- Added validation for On hold reasons and ticket ownership.
+- Implemented the related API routes and UI integration.
+
+#### Feature 20 — Emergency Contacts
+
+- Contributed to the Emergency Contact functionality.
+- Worked on emergency contact application logic and related database changes.
+- Contributed to emergency contact seed data and account-related handling.
+
+#### Feature 23 — In-app Notifications
+
+- Implemented notification APIs for retrieving a user's own notifications.
+- Implemented marking notifications as read.
+- Added role-based notification permissions.
+- Built the notification bell in the shared AppShell.
+- Displayed the unread notification count.
+- Built the shared Notifications page.
+- Integrated the UI with the notification APIs.
+
+#### Code Review and Testing
+
+- Reviewed the Building Manager's Ticket Management workflows (Feature 13), together with Ayesha Siddiqa.
+- Added tests for assigned-ticket services, adapters, and API routes.
+- Tested ticket ownership and status-related functionality.
+- Added tests for notification APIs and permissions.
+- Added UI tests for the Notification Bell and Notifications page.
+- Ran the full test suite for BB-2305: 122 suites and 1910 tests passed.
+- TypeScript typecheck and ESLint passed.
