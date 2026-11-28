@@ -95,9 +95,9 @@ The whole app on 28 November, after every Release 1 feature merged:
 | Lines | 94.7% (2,797 of 2,952) |
 
 The business rules in `src/services/` are at 97.5% of statements and every one of their 275 functions is tested.
-Every component folder is above 86%, except `components/shifts`: the guard and manager shift screens have no component
-tests yet (0%), so the rules behind them are tested in the services but the screens were only checked by hand. That is
-the next gap to close. On 20 November, with only log-in, the figures were 97.0%, 97.5%, 100% and 99.4% of a much
+Every component folder is above 86%. The one gap in that report, the guard and manager shift screens
+(`components/shifts`, 0%), was closed the same evening: SonarCloud refused a fix to those screens as untested new code,
+so we added component tests for both (#109). On 20 November, with only log-in, the figures were 97.0%, 97.5%, 100% and 99.4% of a much
 smaller codebase (406 statements).
 
 Coverage counts the business rules (`src/services/`), the shared helpers in `src/lib/` and the components with logic.
