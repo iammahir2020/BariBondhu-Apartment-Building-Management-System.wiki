@@ -3,7 +3,7 @@
 | Member | User class | Features owned | SRS / SDS | UI | Code | Review | Testing | Documentation |
 |---|---|---|---|---|---|---|---|---|
 | Mahir Al Kamal | Resident | | | | | | | |
-| Jannatul Ferdus Nishi | Building Manager | Feature 5 — Monthly Bill Generation (BM-03)<br>Feature 13 — Ticket Management (BM-06 and BM-07) | Prepared the Building Manager SRS and SDS for BM-01 through BM-22 | Built the monthly billing and manager-side ticket interfaces | Integrated billing data and implemented ticket assignment, closure, and reopening | Reviewed ticket-related pull requests | Checked billing validation and ticket status transitions | Wrote use case narratives and created 7 use case diagrams and 3 state diagrams |
+| Jannatul Ferdus Nishi | Building Manager | Feature 5 — Monthly Bill Generation (BM-03)<br>Feature 13 — Ticket Management (BM-06 and BM-07) | Prepared the Building Manager SRS and SDS for BM-01 through BM-22 | Built the monthly billing and manager-side ticket interfaces | Integrated billing data and implemented ticket assignment, closure, and reopening | Monthly billing reviewed by Mahir Al Kamal<br>Ticket management reviewed by Adika Rahman and Ayesha Siddiqa | Checked billing validation and ticket status transitions | Wrote use case narratives and created 7 use case diagrams and 3 state diagrams |
 | Tawhid | Security Guard | | | | | | | |
 | Ayesha Siddiqa | Committee Member | Feature 4 — Charge Rates (CM-01)<br>Feature 9 — Expenses (BM-08 and CM-02)<br>Feature 10 — Monthly Fund Summary (BM-12 and RES-05) | Prepared the Committee Member SDS: use cases, narratives, and state diagrams | Built the rates, expense, opening balance, and fund summary pages, and the Fund card on the manager and committee homes | Implemented the rate, expense, opening balance, fund summary, and publish services, with routes and migrations | Reviewed the Feature 6 and Feature 21 pull requests | Wrote unit tests for the services and fund pages | Wrote test cases for CM-01, BM-08, CM-02, BM-12, and RES-05 |
 | Adika Rahman | Maintenance Staff | | | | | | | |
@@ -33,7 +33,8 @@ Prepared the Building Manager sections of the Software Requirements Specificatio
 
 #### Code Review and Testing
 
-- Reviewed ticket-related pull requests and checked how resident-reported tickets fit into the Building Manager's assignment and follow-up workflows.
+- Mahir Al Kamal reviewed the Monthly Bill Generation workflow (BM-03).
+- Adika Rahman and Ayesha Siddiqa reviewed the Building Manager's Ticket Management workflows (BM-06 and BM-07).
 - Checked monthly billing scenarios involving invalid rates or dates, duplicate bills, outstanding balances, and available credits.
 - Checked whether assigning, closing, and reopening tickets produced the expected status updates.
 
