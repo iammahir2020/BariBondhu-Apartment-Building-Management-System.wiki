@@ -85,7 +85,9 @@ full write-up is in `docs/decisions.md` and on the [[Architectural Pattern]], [[
 
 ### The sprint boards for the code (21–28 November)
 
-<!-- Screenshot: the board with the Sprint 1 and Sprint 2 lists on 28 November -->
+![Sprint 1 lists on 28 November: 88 cards in Done, nothing left in To do, Doing or Review](images/trello-discord/trello-sprint1-2026-11-28.png)
+
+![Sprint 2 lists on 28 November: 56 cards in Done, nothing in Doing or Review](images/trello-discord/trello-sprint2-2026-11-28.png)
 
 When coding started we added a **To do / Doing / Review / Done** set of lists for each of the two sprints: Sprint 1
 from 21 November and Sprint 2 from 25 November, with 28 November as a buffer day before the demo. Every ticket in
@@ -106,6 +108,8 @@ The board also recorded a handover. On 28 November the guest exit and Visitors i
 were still in To do, so Mahir took them over from Tawhid to finish the gate flow for the demo. He wrote on BB-1802
 why and what it built on, moved the cards through Doing and Review with the pull request's link (#107) on BB-1806, and
 to Done once it merged.
+
+![The handover comment on BB-1802](images/trello-discord/trello-card-handover-bb1802.png)
 
 ## 3.2 Discord
 
