@@ -5,7 +5,7 @@
 | Mahir Al Kamal | Resident | | | | | | | |
 | Jannatul Ferdus Nishi | Building Manager | Feature 5 — Monthly Bill Generation (BM-03)<br>Feature 13 — Ticket Management (BM-06 and BM-07) | Prepared the Building Manager SRS and SDS for BM-01 through BM-22 | Built the monthly billing and manager-side ticket interfaces | Integrated billing data and implemented ticket assignment, closure, and reopening | Reviewed ticket-related pull requests | Checked billing validation and ticket status transitions | Wrote use case narratives and created 7 use case diagrams and 3 state diagrams |
 | Tawhid | Security Guard | | | | | | | |
-| Ayesha Siddiqa | Committee Member | | | | | | | |
+| Ayesha Siddiqa | Committee Member | Feature 4 — Charge Rates (CM-01)<br>Feature 9 — Expenses (BM-08 and CM-02)<br>Feature 10 — Monthly Fund Summary (BM-12 and RES-05) | Prepared the Committee Member SDS: use cases, narratives, and state diagrams | Built the rates, expense, opening balance, and fund summary pages, and the Fund card on the manager and committee homes | Implemented the rate, expense, opening balance, fund summary, and publish services, with routes and migrations | Reviewed the Feature 6 and Feature 21 pull requests | Wrote unit tests for the services and fund pages | Wrote test cases for CM-01, BM-08, CM-02, BM-12, and RES-05 |
 | Adika Rahman | Maintenance Staff | | | | | | | |
 
 ## Details per member
@@ -40,5 +40,33 @@ Prepared the Building Manager sections of the Software Requirements Specificatio
 ### Tawhid
 
 ### Ayesha Siddiqa
+
+#### Requirements and Design
+
+Prepared the Committee Member sections of the Software Design Specification (SDS), with use case narratives for logging in, charge rates, expenses, the opening balance, and the fund summary. Created the use case diagrams and the state diagrams for Expense, Opening balance, Fund summary, and Charge rate.
+
+#### Feature 4 — Charge Rates (CM-01)
+
+- Implemented the ChargeRate table and the service for setting a new rate, with the meeting date and an audit log entry.
+- Implemented the current rates and rate history, and the Rates and history page.
+
+#### Feature 9 — Expenses (BM-08 and CM-02)
+
+- Implemented the Expense table and the service to record, edit, resubmit, and correct an expense.
+- Implemented approving an expense, or rejecting it with a reason, in the committee interface.
+- Built the Expenses page for the manager and the Approve expenses page for the committee.
+
+#### Feature 10 — Monthly Fund Summary (BM-12 and RES-05)
+
+- Implemented the opening balance workflow: the manager enters it and the committee approves or rejects it.
+- Implemented the monthly calculation: opening balance, collected from Paid bills, spent by category from Approved expenses, closing balance, and total outstanding.
+- Implemented publishing a month only after it has ended, with the first month needing an approved opening balance.
+- Built the Fund pages for the manager, residents, and the committee, and the Fund card on the manager and committee homes.
+- Not built: Revised recalculation, sending the summary as an announcement, and draft preview. Collected counts online payments only.
+
+#### Code Review and Testing
+
+- Reviewed the Feature 6 and Feature 21 pull requests.
+- Wrote test cases for CM-01, BM-08, CM-02, BM-12, and RES-05, and unit tests for the services and fund pages.
 
 ### Adika Rahman
